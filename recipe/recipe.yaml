@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "2.18.2"
+  version: "2.18.4"
   python_check_max: "3.15"
   uv_dynamic_versioning_min: "0.14.1"
   pip_install: -m pip install . -vv --no-deps --no-build-isolation --disable-pip-version-check --check-build-dependencies
@@ -14,10 +14,10 @@ recipe:
 source:
   - target_directory: httpcore2
     url: https://files.pythonhosted.org/packages/source/h/httpcore2/httpcore2-${{ version }}.tar.gz
-    sha256: a794e9d7aecebfa87b67cb0d1b4db07eb307ffb7775c6c95c7f9de2e7b1c791d
+    sha256: f8f285fb4c43aa6225502cedc15e12f0f92f1e1db336299f0e2992df9a925458
   - target_directory: httpx2
     url: https://files.pythonhosted.org/packages/source/h/httpx2/httpx2-${{ version }}.tar.gz
-    sha256: 2efbda213d2f2d3dc92516b7269b18f038fde2abdaaec9a57f14fa169fee22db
+    sha256: 7004a5b106745b48a99065df79d62b7718a5ae8808e50ed2dfc11b0609972e19
 
 build:
   noarch: python
