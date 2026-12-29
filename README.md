@@ -20,7 +20,7 @@ About httpx2
 
 Home: https://pypi.org/project/httpx2
 
-Package license: BSD-3-Clause
+Package license: BSD-3-Clause and MIT
 
 Summary: The next generation HTTP client.
 
