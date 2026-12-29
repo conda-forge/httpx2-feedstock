@@ -120,6 +120,8 @@ outputs:
             PYTHONUTF8: "1"
           content:
             - httpx2 --help
+    about:
+        license: BSD-3-Clause and MIT
 
 about:
   homepage: https://pypi.org/project/httpx2
