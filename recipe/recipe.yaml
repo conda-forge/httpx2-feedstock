@@ -64,6 +64,7 @@ outputs:
       homepage: https://pypi.org/project/httpcore2
       summary: A minimal low-level HTTP client.
       license_file: httpcore2/LICENSE.md
+      license: BSD-3-Clause
 
   - package:
       name: httpx2
@@ -120,13 +121,11 @@ outputs:
             PYTHONUTF8: "1"
           content:
             - httpx2 --help
-    about:
-        license: BSD-3-Clause and MIT
 
 about:
   homepage: https://pypi.org/project/httpx2
   summary: The next generation HTTP client.
-  license: BSD-3-Clause
+  license: BSD-3-Clause and MIT
   repository: https://github.com/pydantic/httpx2
   license_file: httpx2/LICENSE.md
 
